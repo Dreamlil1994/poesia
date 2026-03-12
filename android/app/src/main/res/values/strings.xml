@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">poesia</string>
+    <string name="title_activity_main">poesia</string>
+    <string name="package_name">com.poesia.app</string>
+    <string name="custom_url_scheme">com.poesia.app</string>
+</resources>
